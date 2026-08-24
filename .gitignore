@@ -1,0 +1,14 @@
+node_modules
+.vercel
+.output
+.tanstack
+dist
+screenshots
+artifacts
+*.log
+.env
+.env.*
+.grok/status
+.grok/skills
+.grok/references
+.DS_Store
