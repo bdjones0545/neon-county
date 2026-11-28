@@ -32,6 +32,8 @@ export function StartScreen({ onPlay, touch }: Props) {
           {ready ? "Enter the city" : "Loading city…"}
         </button>
 
+        <a href="/about.html" className="mt-3 text-sm text-muted underline">About Neon County</a>
+
         {touch ? (
           <dl className="mt-8 grid w-full grid-cols-2 gap-x-6 gap-y-2 text-left text-sm text-muted">
             <div>
