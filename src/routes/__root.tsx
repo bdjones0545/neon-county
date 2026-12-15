@@ -46,6 +46,7 @@ export const Route = createRootRoute({
           <Outlet />
         </AuthProvider>
         <Scripts />
+        <script async src="/site-metrics.js" />
       </body>
     </html>
   ),
