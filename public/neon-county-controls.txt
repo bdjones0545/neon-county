@@ -1,0 +1,17 @@
+# Neon County controls | Neon County
+
+Find the keyboard controls and plan your first trip out of Harbor City. Choose where you want to go.
+
+To leave the city, use WASD to move, press E to enter a vehicle and drive to Harbor Air. Select a charter to another region.
+
+Space applies the handbrake and Escape pauses the game. The travel card is a quick reference. It does not change your saved game.
+
+## Inputs
+
+- Destination (Vostra, Kavir, Koryo, Harbor City)
+- Starting point (On foot, In a car, At Harbor Air)
+
+In browsers with WebMCP, neon_county_worksheet uses the supplied fields in order, named field1, field2 and so on. It returns text without reading accounts or sending requests.
+
+- [Neon County controls](https://neon-county.vercel.app/neon-county-controls.html)
+- [Explore Neon County](https://neon-county.vercel.app/)

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "neon-county",
+  "name": "Neon County",
+  "category": "Games",
+  "url": "https://neon-county.vercel.app/",
+  "task": "Drive through four open-world regions",
+  "description": "Explore Harbor City on your own, then catch a charter flight to Vostra, Kavir or Koryo.",
+  "keywords": [
+    "game",
+    "sandbox",
+    "driving",
+    "cars",
+    "single player",
+    "city",
+    "action",
+    "exploration"
+  ],
+  "links": {
+    "Controls": "https://neon-county.vercel.app/about.html",
+    "Neon County controls": "https://neon-county.vercel.app/neon-county-controls.html"
+  },
+  "guide": "https://neon-county.vercel.app/llms.txt",
+  "resource": {
+    "title": "Neon County controls",
+    "url": "https://neon-county.vercel.app/neon-county-controls.html",
+    "text": "https://neon-county.vercel.app/neon-county-controls.txt",
+    "requiresAccount": false,
+    "webMCP": {
+      "name": "neon_county_worksheet",
+      "readOnly": true,
+      "inputs": {
+        "field1": {
+          "label": "Destination",
+          "options": [
+            "Vostra",
+            "Kavir",
+            "Koryo",
+            "Harbor City"
+          ]
+        },
+        "field2": {
+          "label": "Starting point",
+          "options": [
+            "On foot",
+            "In a car",
+            "At Harbor Air"
+          ]
+        }
+      }
+    }
+  }
+}
